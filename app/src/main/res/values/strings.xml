@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Jnanetra</string>
+    <string name="title_visionavi">Jnanetra</string>
+    <string name="subtitle_visionavi">AI-Powered Assistive Vision</string>
+    <string name="full_assistance">Full Assistance</string>
+    <string name="full_assistance_desc">Combined object and face detection for smart navigation.</string>
+    <string name="object_detection">Object Detection</string>
+    <string name="object_detection_desc">Identify objects and obstacles in your environment.</string>
+    <string name="face_detection">Face Detection</string>
+    <string name="face_detection_desc">Detect and notify when people are in front of you.</string>
+</resources>
